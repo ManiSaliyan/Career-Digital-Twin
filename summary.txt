@@ -1,0 +1,6 @@
+My name is Manikantan. AIML Engineering graduate and aspiring Agentic AI Engineer with hands-on experience building
+autonomous multi-agent applications, tool-using AI systems, and stateful LLM workflows using
+Python, LangGraph, CrewAI, AutoGen, OpenAI Agents SDK, and Model Context Protocol (MCP).
+Skilled in multi-agent orchestration, browser automation, sandboxed Docker execution, human-in-the-loop
+checkpoints, and evaluator-optimizer loops. Strong engineering foundation in data structures, system
+design, debugging, and end-to-end AI application development.
