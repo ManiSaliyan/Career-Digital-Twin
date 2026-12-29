@@ -42,4 +42,4 @@ if __name__ == "__main__":
             examples=EXAMPLES,
             chatbot=gr.Chatbot(show_label=False,buttons=[]),
         )
-    demo.launch(allowed_paths=["assets"])  # if using a local avatar image
+    demo.launch(allowed_paths=["assets"],  server_name="0.0.0.0",server_port=int(os.environ.get("PORT", 7860)))  # if using a local avatar image
