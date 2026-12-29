@@ -1,7 +1,7 @@
 from pypdf import PdfReader
 
 text = ""
-document = PdfReader(r"C:\Users\PC\projects\agents\1_foundations\Digital_Twin\Manikantan-LinkedIn.pdf.pdf")
+document = PdfReader("Manikantan-LinkedIn.pdf.pdf")
 for page in document.pages:
     text+=page.extract_text()
 text+="""
@@ -52,7 +52,7 @@ presentation.
 """
 
 summary =""
-with open(r"C:\Users\PC\projects\agents\1_foundations\twin\summary.txt","r") as file:
+with open("summary.txt","r") as file:
     summary+=file.read()
 
 TWIN_SYSTEM_PROMPT = f"""
